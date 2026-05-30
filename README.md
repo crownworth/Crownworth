@@ -1,6 +1,6 @@
 # Hi, I'm Abiodun 👋
 
-PhD Researcher in Human-Computer Interaction (HCI) and Digital Health  
+PhD Researcher in Human-Computer Interaction (HCI), Digital Health, and Telemedicine
 Bournemouth University, United Kingdom  
 
 ---
